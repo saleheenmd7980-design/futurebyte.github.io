@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Future Byte - Learn AI, Cybersecurity and General Knowledge.">
+    <title>Future Byte | Learn Something New</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">Future<span>Byte</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#notes">Study Notes</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <p class="tagline">LEARN • EXPLORE • GROW</p>
+        <h1>Welcome to <span>Future Byte</span></h1>
+        <p>
+            Explore technology, improve your knowledge and build
+            your future with easy-to-understand learning materials.
+        </p>
+        <a href="#subjects" class="main-btn">Explore Subjects</a>
+    </section>
+
+    <section class="subjects section" id="subjects">
+        <h2>Explore Our Subjects</h2>
+        <p class="section-description">
+            Choose a subject to start learning.
+        </p>
+
+        <div class="subject-grid">
+            <article class="subject-card" data-subject="ai">
+                <div class="subject-icon">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>Understand AI, machine learning and future technologies.</p>
+                <button onclick="openSubject('ai')">Explore AI</button>
+            </article>
+
+            <article class="subject-card" data-subject="cyber">
+                <div class="subject-icon">🔐</div>
+                <h3>Cybersecurity</h3>
+                <p>Learn about digital safety, privacy and cyber threats.</p>
+                <button onclick="openSubject('cyber')">Explore Cybersecurity</button>
+            </article>
+
+            <article class="subject-card" data-subject="general">
+                <div class="subject-icon">🌍</div>
+                <h3>General Knowledge</h3>
+                <p>Discover science, geography, history and the world.</p>
+                <button onclick="openSubject('general')">Explore GK</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="notes-section section" id="notes">
+        <h2>Study Notes</h2>
+        <p class="section-description">
+            Select a chapter and explore detailed learning material.
+        </p>
+
+        <div class="notes-controls">
+            <input
+                type="search"
+                id="subjectSearch"
+                placeholder="Search chapters or topics..."
+                aria-label="Search chapters"
+            >
+            <select id="chapterSelect" aria-label="Select a chapter">
+                <option value="">Choose a subject first</option>
+            </select>
+        </div>
+
+        <div id="notes-content">
+            <div class="empty-message">
+                Select a subject above to begin learning.
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Future<span>Byte</span></h3>
+    <p>Learn today. Lead tomorrow.</p>
+    <p class="copyright">© 2026 Future Byte. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
